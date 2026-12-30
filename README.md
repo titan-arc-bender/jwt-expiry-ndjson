@@ -1,0 +1,1 @@
+Decodes JWT tokens from stdin alongside DNS zone labels, emits expiration records as NDJSON, and commits output via atomic rename.
